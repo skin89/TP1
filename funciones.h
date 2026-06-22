@@ -14,10 +14,10 @@ typedef struct {
     int total;
 } articulos_t;
 
-void inicializar_articulos(articulos_t articulos[]);
-void cargar_ficha(articulos_t articulos[]);
-void mostrar_articulos(articulos_t articulos[]);
-void mostrar_articulos_ordenados(articulos_t articulos[]);
-int pedir_entero_validado(char mensaje[], int min, int max);
+void inicializar_articulos(articulos_t *articulos);
+void cargar_ficha(articulos_t *articulos);
+void mostrar_articulos(articulos_t *articulos);
+void mostrar_articulos_ordenados(articulos_t *articulos);
+int pedir_entero_validado(const char *mensaje, int min, int max);
 
 #endif

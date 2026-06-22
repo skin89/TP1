@@ -6,9 +6,9 @@ int main(void)
     articulos_t articulos[CANT_ARTICULOS];
     int opcion;
 
-    inicializar_articulos(articulos);
+    inicializar_articulos(&articulos[0]);
 
-    printf("Bienvenido al Trabajo Practico 1 de Informatica 1\n");
+    printf("Bienvenido al Trabajo Practico 1 de Informatica 2\n");
 
     do
     {
