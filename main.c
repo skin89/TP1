@@ -23,15 +23,15 @@ int main(void)
         switch(opcion)
         {
             case 1:
-                cargar_ficha(articulos);
+                cargar_ficha(&articulos[0]);
                 break;
 
             case 2:
-                mostrar_articulos(articulos);
+                mostrar_articulos(&articulos[0]);
                 break;
 
             case 3:
-                mostrar_articulos_ordenados(articulos);
+                mostrar_articulos_ordenados(&articulos[0]);
                 break;
 
             case 0:
